@@ -1,0 +1,147 @@
+[
+  {
+    "number": "1.1",
+    "title": "Getting Started",
+    "url": "https://www.composingprograms.com/pages/11-getting-started.html"
+  },
+  {
+    "number": "1.2",
+    "title": "Elements of Programming",
+    "url": "https://www.composingprograms.com/pages/12-elements-of-programming.html"
+  },
+  {
+    "number": "1.3",
+    "title": "Defining New Functions",
+    "url": "https://www.composingprograms.com/pages/13-defining-new-functions.html"
+  },
+  {
+    "number": "1.4",
+    "title": "Designing Functions",
+    "url": "https://www.composingprograms.com/pages/14-designing-functions.html"
+  },
+  {
+    "number": "1.5",
+    "title": "Control",
+    "url": "https://www.composingprograms.com/pages/15-control.html"
+  },
+  {
+    "number": "1.6",
+    "title": "Higher-Order Functions",
+    "url": "https://www.composingprograms.com/pages/16-higher-order-functions.html"
+  },
+  {
+    "number": "1.7",
+    "title": "Recursive Functions",
+    "url": "https://www.composingprograms.com/pages/17-recursive-functions.html"
+  },
+  {
+    "number": "2.1",
+    "title": "Introduction",
+    "url": "https://www.composingprograms.com/pages/21-introduction.html"
+  },
+  {
+    "number": "2.2",
+    "title": "Data Abstraction",
+    "url": "https://www.composingprograms.com/pages/22-data-abstraction.html"
+  },
+  {
+    "number": "2.3",
+    "title": "Sequences",
+    "url": "https://www.composingprograms.com/pages/23-sequences.html"
+  },
+  {
+    "number": "2.4",
+    "title": "Mutable Data",
+    "url": "https://www.composingprograms.com/pages/24-mutable-data.html"
+  },
+  {
+    "number": "2.5",
+    "title": "Object-Oriented Programming",
+    "url": "https://www.composingprograms.com/pages/25-object-oriented-programming.html"
+  },
+  {
+    "number": "2.6",
+    "title": "Implementing Classes and Objects",
+    "url": "https://www.composingprograms.com/pages/26-implementing-classes-and-objects.html"
+  },
+  {
+    "number": "2.7",
+    "title": "Object Abstraction",
+    "url": "https://www.composingprograms.com/pages/27-object-abstraction.html"
+  },
+  {
+    "number": "2.8",
+    "title": "Efficiency",
+    "url": "https://www.composingprograms.com/pages/28-efficiency.html"
+  },
+  {
+    "number": "2.9",
+    "title": "Recursive Objects",
+    "url": "https://www.composingprograms.com/pages/29-recursive-objects.html"
+  },
+  {
+    "number": "3.1",
+    "title": "Introduction",
+    "url": "https://www.composingprograms.com/pages/31-introduction.html"
+  },
+  {
+    "number": "3.2",
+    "title": "Functional Programming",
+    "url": "https://www.composingprograms.com/pages/32-functional-programming.html"
+  },
+  {
+    "number": "3.3",
+    "title": "Exceptions",
+    "url": "https://www.composingprograms.com/pages/33-exceptions.html"
+  },
+  {
+    "number": "3.4",
+    "title": "Interpreters for Languages with Combination",
+    "url": "https://www.composingprograms.com/pages/34-interpreters-for-languages-with-combination.html"
+  },
+  {
+    "number": "3.5",
+    "title": "Interpreters for Languages with Abstraction",
+    "url": "https://www.composingprograms.com/pages/35-interpreters-for-languages-with-abstraction.html"
+  },
+  {
+    "number": "4.1",
+    "title": "Introduction",
+    "url": "https://www.composingprograms.com/pages/41-introduction.html"
+  },
+  {
+    "number": "4.2",
+    "title": "Implicit Sequences",
+    "url": "https://www.composingprograms.com/pages/42-implicit-sequences.html"
+  },
+  {
+    "number": "4.3",
+    "title": "Declarative Programming",
+    "url": "https://www.composingprograms.com/pages/43-declarative-programming.html"
+  },
+  {
+    "number": "4.4",
+    "title": "Logic Programming",
+    "url": "https://www.composingprograms.com/pages/44-logic-programming.html"
+  },
+  {
+    "number": "4.5",
+    "title": "Unification",
+    "url": "https://www.composingprograms.com/pages/45-unification.html"
+  },
+  {
+    "number": "4.6",
+    "title": "Distributed Computing",
+    "url": "https://www.composingprograms.com/pages/46-distributed-computing.html"
+  },
+  {
+    "number": "4.7",
+    "title": "Distributed Data Processing",
+    "url": "https://www.composingprograms.com/pages/47-distributed-data-processing.html"
+  },
+  {
+    "number": "4.8",
+    "title": "Parallel Computing",
+    "url": "https://www.composingprograms.com/pages/48-parallel-computing.html"
+  }
+]
